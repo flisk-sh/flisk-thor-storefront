@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a problem with flisk-thor-storefront
+body:
+  - type: input
+    id: detail-1
+    attributes:
+      label: "Storefront route"
+    validations:
+      required: true
+  - type: input
+    id: detail-2
+    attributes:
+      label: "Thor or Flisk option"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-3
+    attributes:
+      label: "Command output (redacted)"
+    validations:
+      required: true

@@ -253,3 +253,5 @@ These require a configured development store and a working Docker engine:
 6. Run `flisk down` and confirm no stack containers remain.
 
 Public-schema codegen, host builds, and fixture-backed unit checks are available without tenant credentials. They do not establish successful live Thor access, Traefik routing, container startup, hot reload, or teardown. The OpenSpec live done tasks remain open until those checks pass.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.

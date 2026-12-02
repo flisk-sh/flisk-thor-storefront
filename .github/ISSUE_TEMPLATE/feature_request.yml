@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to flisk-thor-storefront
+body:
+  - type: input
+    id: detail-1
+    attributes:
+      label: "Storefront route"
+    validations:
+      required: true
+  - type: input
+    id: detail-2
+    attributes:
+      label: "Thor or Flisk option"
+    validations:
+      required: true
+  - type: input
+    id: detail-3
+    attributes:
+      label: "Relevant output or current behavior (redacted)"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-4
+    attributes:
+      label: "Describe the requested change and why it would help"
+    validations:
+      required: true

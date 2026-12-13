@@ -23,7 +23,7 @@
     "vite": "^6.3.0",
     "@vitejs/plugin-vue": "^6.0.11",
     "vue-tsc": "^3.3.14",
-    "@graphql-codegen/cli": "^6.0.0",
+    "@graphql-codegen/cli": "^8.0.0",
     "@thor-commerce/graphql-codegen-preset": "1.1.0",
     "graphql": "^16.11.0",
     "vitest": "^3.2.0",

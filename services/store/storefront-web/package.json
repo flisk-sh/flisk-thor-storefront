@@ -28,7 +28,7 @@
     "graphql": "^16.11.0",
     "vitest": "^3.2.0",
     "@graphql-codegen/introspection": "^5.0.0",
-    "@graphql-codegen/typescript": "^5.0.0",
+    "@graphql-codegen/typescript": "^7.0.1",
     "@thor-commerce/graphql-codegen": "^1.0.2"
   }
 }

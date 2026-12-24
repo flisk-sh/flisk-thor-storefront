@@ -20,7 +20,7 @@
     "build:local": "vue-tsc --noEmit && vite build --config vite.config.local.ts"
   },
   "dependencies": {
-    "vue": "^3.5.0"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",

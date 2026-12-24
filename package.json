@@ -18,6 +18,9 @@
     "flisk:dry-run": "flisk up --dry-run",
     "flisk:up": "flisk up"
   },
+  "overrides": {
+    "graphql": "^17.1.0"
+  },
   "devDependencies": {
     "@flisk-sh/flisk": "1.4.5"
   }

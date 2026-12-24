@@ -1,6 +1,12 @@
 {
   "name": "@flisk-thor/thor-bff",
   "version": "0.0.1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/flisk-thor-storefront.git",
+    "directory": "services/store/thor-bff"
+  },
   "type": "module",
   "scripts": {
     "dev": "bun --watch src/index.ts",

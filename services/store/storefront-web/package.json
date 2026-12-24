@@ -31,7 +31,7 @@
     "vue-tsc": "^3.3.14",
     "@graphql-codegen/cli": "^8.0.0",
     "@thor-commerce/graphql-codegen-preset": "1.1.0",
-    "graphql": "^16.11.0",
+    "graphql": "^17.1.0",
     "vitest": "^5.1.2",
     "@graphql-codegen/introspection": "^7.0.0",
     "@graphql-codegen/typescript": "^7.0.1",

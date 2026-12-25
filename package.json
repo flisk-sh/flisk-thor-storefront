@@ -22,6 +22,6 @@
     "graphql": "^17.1.0"
   },
   "devDependencies": {
-    "@flisk-sh/flisk": "1.4.5"
+    "@flisk-sh/flisk": "1.4.95"
   }
 }

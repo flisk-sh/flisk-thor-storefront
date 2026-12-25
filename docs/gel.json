@@ -84,7 +84,9 @@
     "workflow-pipe-to-shell": "report",
     "shared-files": "report",
     "crawl-loop": "report",
-    "redundant-npm-install": "report"
+    "redundant-npm-install": "report",
+    "said-untested": "report",
+    "browser-tests-run": "report"
   },
   "status": "active",
   "owner": "@odykyi"
